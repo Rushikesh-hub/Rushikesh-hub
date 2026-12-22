@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=220&section=header&text=Rushikesh%20Muneshwar&fontSize=48&fontColor=ffffff&fontAlignY=36&desc=AI%20Engineer%20%C2%B7%20Data%20Scientist%20%C2%B7%20Project%20Associate%20%40%20C-DAC&descAlignY=58&descSize=18" width="100%" alt="Rushikesh Muneshwar" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=220&section=header&text=Rushikesh%20Muneshwar&fontSize=48&fontColor=ffffff&fontAlignY=36&desc=AI%20Engineer%20%C2%20Project%20Associate%20%40%20C-DAC&descAlignY=58&descSize=18" width="100%" alt="Rushikesh Muneshwar" />
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=0E75B6&center=true&vCenter=true&width=650&lines=I+build+production-grade+AI+systems;RAG+Knowledge+Assistants+%26+Agentic+AI;Medical+Computer+Vision+%26+ML+Pipelines;Deployable+systems%2C+not+just+notebooks" alt="Typing intro" />
 
@@ -26,7 +26,11 @@
 
 ```mermaid
 flowchart LR
-    A[Classical ML/DL] --> B[NLP & Embeddings] --> C[RAG Systems] --> D[Agentic AI] --> E[Production APIs] --> F[GenAI SaaS]
+    A["Classical ML and DL"] --> B["NLP and Embeddings"]
+    B --> C["RAG Systems"]
+    C --> D["Agentic AI"]
+    D --> E["Production APIs"]
+    E --> F["GenAI SaaS"]
 ```
 
 ---
@@ -38,7 +42,7 @@ flowchart LR
 <!-- Add 2–3 bullets about your Project Associate work here -->
 
 ### 🔹 Intern · C-DAC, Bangalore
-`Mar 2025 – Sept 2026`
+`Mar 2025 – Nov 2026`
 - Architected an **IoT Device Management System** using FastAPI, React.js, PostgreSQL and Docker
 - Served as **Lab Incharge**, managing technical operations and support for 75+ students
 
