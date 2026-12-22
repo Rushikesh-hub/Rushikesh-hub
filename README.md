@@ -1,359 +1,277 @@
-# 👋 Hi, I'm Rushikesh Muneshwar
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=220&section=header&text=Rushikesh%20Muneshwar&fontSize=48&fontColor=ffffff&fontAlignY=36&desc=AI%20Engineer%20%C2%B7%20Data%20Scientist%20%C2%B7%20Project%20Associate%20%40%20C-DAC&descAlignY=58&descSize=18" width="100%" alt="Rushikesh Muneshwar" />
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=0E75B6&center=true&vCenter=true&width=650&lines=I+build+production-grade+AI+systems;RAG+Knowledge+Assistants+%26+Agentic+AI;Medical+Computer+Vision+%26+ML+Pipelines;Deployable+systems%2C+not+just+notebooks" alt="Typing intro" />
+
+<br/>
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=googlechrome&logoColor=white)](https://rushikeshmuneshwar.in)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/rushikesh-muneshwar)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:rushikeshmuneshwar2@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Rushikesh-hub)
+
 ![Profile Views](https://komarev.com/ghpvc/?username=Rushikesh-hub&label=Profile%20Views&color=0e75b6&style=flat)
-![Visitors](https://visitor-badge.laobi.icu/badge?page_id=Rushikesh-hub)
 
-🚀 **AI Engineer · Data Scientist**
-🎓 B.Tech CSE — **IIIT Raichur (2021–2025)** | Intern @ **CDAC Bangalore**
-💡 I build **production-grade AI systems** — from classical ML pipelines and Medical CV to RAG Knowledge Assistants, Agentic Sales Bots, and multi-agent orchestration platforms.
-
-📍 Maharashtra, India | 🌐 [Portfolio](https://rushikeshmuneshwar.in)
-📧 [rushikeshmuneshwar2@gmail.com](mailto:rushikeshmuneshwar2@gmail.com) | 🔗 [LinkedIn](https://linkedin.com/in/rushikesh-muneshwar) | 🐙 [GitHub](https://github.com/Rushikesh-hub)
+</div>
 
 ---
 
-## 🧠 What I Build
+## 👨‍💻 About Me
 
+- 💼 **Project Associate at C-DAC, Bangalore** (since 1 December 2026)
+- 🎓 **B.Tech in CSE**, IIIT Raichur (2021–2025)
+- 🧠 I work across classical ML, medical computer vision, RAG, agentic AI and multi-agent orchestration
+- 📍 From Maharashtra, India
+
+```mermaid
+flowchart LR
+    A[Classical ML/DL] --> B[NLP & Embeddings] --> C[RAG Systems] --> D[Agentic AI] --> E[Production APIs] --> F[GenAI SaaS]
 ```
-Classical ML/DL  ──►  NLP & Embeddings  ──►  RAG Systems  ──►  Agentic AI  ──►  Production APIs  ──►  GenAI SaaS
-```
 
 ---
 
-## 🔧 Technical Skills
+## 🏢 Experience
 
-### 🖥️ Programming Languages
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-003B57?style=for-the-badge&logo=postgresql&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![HTML](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+### 🔹 Project Associate · C-DAC, Bangalore
+`Dec 2026 – Present`
+<!-- Add 2–3 bullets about your Project Associate work here -->
 
-### 🤖 Machine Learning & Classical AI
-![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
-![XGBoost](https://img.shields.io/badge/XGBoost-FF6600?style=for-the-badge&logo=xgboost&logoColor=white)
-![LightGBM](https://img.shields.io/badge/LightGBM-0176C2?style=for-the-badge&logo=lightgbm&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
-
-📌 **Techniques:** Supervised & Unsupervised Learning · Feature Engineering · Cross-Validation · SHAP Explainability · Calibration · Cost-Sensitive Learning · SMOTE / Imbalance Handling · Anomaly Detection (Isolation Forest, One-Class SVM)
-
-### 🧠 Deep Learning & Computer Vision
-![Keras](https://img.shields.io/badge/Keras-D00000?style=for-the-badge&logo=keras&logoColor=white)
-![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
-
-📌 **Techniques:** CNNs · Transfer Learning (ResNet18, MobileNetV2, ResNet152) · Batch Norm · LR Scheduling · Early Stopping · ONNX / TorchScript Optimization · Medical Image Analysis · Real-Time Webcam Inference
-
-### 🔮 Generative AI & LLMs
-![HuggingFace](https://img.shields.io/badge/HuggingFace-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
-![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white)
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
-
-📌 **Techniques:** Prompt Engineering (few-shot, CoT, role prompting) · RAG Pipelines · Chunking Strategies · Dense & Hybrid Retrieval · Re-ranking · Context Compression · LLM-as-Judge Evaluation · Hallucination Mitigation · Instruction-Tuned Models · Text-to-Image (Diffusers)
-
-
-### 🔍 Embeddings & Vector Search
-![FAISS](https://img.shields.io/badge/FAISS-0668E1?style=for-the-badge&logo=meta&logoColor=white)
-![Pinecone](https://img.shields.io/badge/Pinecone-000000?style=for-the-badge)
-
-📌 **Techniques:** SentenceTransformers · Dense + Sparse (BM25) Hybrid Search · Cosine / Euclidean Similarity · ANN Indexing · Embedding Evaluation (MRR, NDCG, Recall@k) · Index Retraining & Maintenance · Recency Weighting & Diversity Re-ranking
-
-### 📊 Data Science & Analytics
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-008080?style=for-the-badge)
-![Seaborn](https://img.shields.io/badge/Seaborn-4B77BE?style=for-the-badge)
-![Plotly](https://img.shields.io/badge/Plotly-3F4F75?style=for-the-badge)
-![Tableau](https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white)
-![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white)
-
-📌 **Skills:** Statistical Analysis · EDA · Interactive Dashboards · Data Storytelling · Confusion Matrices · Precision-Recall Analysis
-
-### 🌐 APIs & Web Development
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
-![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
-![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
-
-📌 **Skills:** REST API Design · JWT Authentication · Pydantic Validation · Background Tasks · Rate Limiting · Bulk Processing · Full-Stack Applications
-
-### 🗄️ Databases, DevOps & MLOps
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=github-actions&logoColor=white)
-![MLflow](https://img.shields.io/badge/MLflow-0194E2?style=for-the-badge&logo=mlflow&logoColor=white)
-
-📌 **Skills:** DB Design · ORM (SQLAlchemy/Alembic) · Docker Compose · CI/CD Pipelines · Structured JSON Logging · Monitoring & Observability · Canary Deployment · Load Testing (Locust) · Experiment Tracking (MLflow / W&B)
-
-### ⚙️ Tools & Environments
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS%20Code-0078D4?style=for-the-badge&logo=visual-studio-code&logoColor=white)
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
-![Google Colab](https://img.shields.io/badge/Google%20Colab-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=black)
+### 🔹 Intern · C-DAC, Bangalore
+`Mar 2025 – Sept 2026`
+- Architected an **IoT Device Management System** using FastAPI, React.js, PostgreSQL and Docker
+- Served as **Lab Incharge**, managing technical operations and support for 75+ students
 
 ---
 
-## 🚀 Project Repositories
+## 🛠️ Tech Stack
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=py,c,js,html,css,react,fastapi,flask,postgres,mysql&perline=10" alt="Languages, web and databases" />
+<br/>
+<img src="https://skillicons.dev/icons?i=sklearn,tensorflow,pytorch,opencv,docker,githubactions,git,github,vscode&perline=10" alt="ML, DevOps and tools" />
+
+</div>
+
+| Area | Tools & Techniques |
+|---|---|
+| 💻 **Languages** | Python, C, SQL, JavaScript, HTML, CSS |
+| 🤖 **Machine Learning** | Scikit-learn, XGBoost, LightGBM · Supervised & unsupervised learning, feature engineering, cross-validation, SHAP, calibration, cost-sensitive learning, SMOTE, Isolation Forest, One-Class SVM |
+| 👁️ **Deep Learning & CV** | TensorFlow, Keras, PyTorch, OpenCV · CNNs, transfer learning (ResNet18, ResNet152, MobileNetV2), batch norm, LR scheduling, early stopping, ONNX / TorchScript, medical imaging, real-time inference |
+| 🔮 **GenAI & LLMs** | OpenAI, Hugging Face, LangChain, Diffusers · Prompt engineering (few-shot, CoT, role), RAG, chunking, hybrid retrieval, re-ranking, context compression, LLM-as-judge, hallucination mitigation, instruction-tuned models |
+| 🔍 **Vector Search** | FAISS, Pinecone, SentenceTransformers · BM25 hybrid search, cosine / Euclidean similarity, ANN indexing, MRR, NDCG, Recall@k, index maintenance, recency and diversity re-ranking |
+| 📊 **Data Science** | Pandas, NumPy, Matplotlib, Seaborn, Plotly, Tableau, Excel · Statistics, EDA, dashboards, data storytelling, precision-recall analysis |
+| 🌐 **APIs & Web** | FastAPI, Flask, Streamlit, React · REST, JWT, Pydantic, background tasks, rate limiting, bulk processing, full-stack apps |
+| ⚙️ **DevOps & MLOps** | PostgreSQL, MySQL, SQLAlchemy, Alembic, Docker Compose, GitHub Actions, MLflow, W&B, Locust · DB design, CI/CD, JSON logging, observability, canary deployment |
+| 🧰 **Environments** | Git, VS Code, Jupyter, Google Colab |
 
 ---
 
-### 🤖 [AI-ENGINEER-Projects](https://github.com/Rushikesh-hub/AI-ENGINEER-Projects)
-*30-Day Production AI Sprint · FastAPI · FAISS · Docker · pytest · 75+ Commits*
+## 🚀 Featured Projects
 
-> **Not notebooks. Deployable systems.** A structured 30-day challenge building 6 production-grade AI applications end-to-end — from raw data to authenticated APIs, containerized with Docker and tested with pytest.
+| Project | What it does | Stack |
+|---|---|---|
+| 🏆 [**AI Hiring Assistant**](https://github.com/Rushikesh-hub/AI-ENGINEER-Projects) | Multi-tenant recruitment SaaS with RAG and semantic matching | `FastAPI` `FAISS` `PostgreSQL` `Docker` |
+| 🛡️ [**Fraud Detection Engine**](https://github.com/Rushikesh-hub/AI-ENGINEER-Projects) | Real-time transaction scoring and alerting | `LightGBM` `SHAP` `Streamlit` |
+| 🧑‍⚕️ [**Skin Disease Detection**](https://github.com/Rushikesh-hub/Skin_Disease_Analysis) | Classifies 10+ dermatological conditions | `ResNet152` `PyTorch` `CUDA` |
+| 🩺 [**Breast Cancer Detection**](https://github.com/Rushikesh-hub/Breast_Cancer_Detection_System) | Industry collaboration with Bosch Global Software Technologies | `Ensemble ML` `OpenCV` |
+| 💬 [**WhatsApp Chat Analyzer**](https://github.com/Rushikesh-hub/Whatsapp_Chat_Analyzer) | Sentiment and behavior insights from chat exports | `NLTK` `spaCy` `Plotly` |
 
-**Skills demonstrated:** ML pipelines · Tabular feature engineering · NLP embeddings · Transfer learning · Vector search · SHAP explainability · FastAPI · JWT auth · Docker Compose · CI/CD · Structured logging · Monitoring dashboards
+### 🤖 30-Day Production AI Sprint
 
----
+**[AI-ENGINEER-Projects](https://github.com/Rushikesh-hub/AI-ENGINEER-Projects)** · 6 applications · 75+ commits · authenticated APIs, Docker and pytest
 
-#### 🏆 MAJOR — AI Hiring Assistant (Production SaaS Platform)
-*Days 22–30 · Full-Stack · RAG · Auth · DB · Docker*
-
-End-to-end multi-tenant recruitment automation platform:
+<details>
+<summary><b>🏆 AI Hiring Assistant (Major · Days 22–30)</b></summary>
 
 | Feature | Details |
 |---|---|
-| **Resume Ingestion** | PDF upload → pdfplumber extraction → NLP field parser → DB persistence |
-| **RAG Document Q&A** | FAISS-indexed resume passages → semantic retrieval → LLM answer generation |
+| **Resume Ingestion** | PDF upload → pdfplumber → NLP field parser → database |
+| **RAG Document Q&A** | FAISS-indexed resume passages → semantic retrieval → LLM answers |
 | **Semantic Matching** | Job description embedding → FAISS top-K → similarity + keyword scoring with explanation |
-| **Bulk Processing** | ZIP upload → FastAPI background tasks → async status polling endpoint |
-| **Auth & Security** | JWT + bcrypt, role-based access (admin/user), audit logging of key actions |
-| **Admin Analytics** | User management, job pipeline metrics, ingestion queue diagnostics |
-| **Testing** | Full pytest suite covering auth routes, upload, parse, match, and chat endpoints |
-| **Deployment** | docker-compose (backend + DB + frontend); GitHub Actions CI; health/readiness probes |
+| **Bulk Processing** | ZIP upload → background tasks → async status polling |
+| **Security** | JWT + bcrypt, admin/user roles, audit logging |
+| **Admin Analytics** | User management, pipeline metrics, ingestion queue diagnostics |
+| **Testing** | pytest suite for auth, upload, parse, match and chat |
+| **Deployment** | Docker Compose, GitHub Actions CI, health and readiness probes |
 
-`FastAPI` `SQLAlchemy` `Alembic` `SentenceTransformers` `FAISS` `JWT` `bcrypt` `PostgreSQL` `Docker` `pytest`
+`FastAPI` `SQLAlchemy` `Alembic` `SentenceTransformers` `FAISS` `JWT` `PostgreSQL` `Docker` `pytest`
+</details>
 
----
+<details>
+<summary><b>🛡️ Real-Time Fraud Detection Engine (Medium · Days 17–21)</b></summary>
 
-#### 🛡️ MEDIUM — Real-Time Fraud Detection Engine
-*Days 17–21 · Streaming · Anomaly Detection · Alerting*
-
-Production streaming fraud scoring system with behavioral intelligence:
-
-- **Streaming simulator** (`simulator.py`) emitting live transaction JSON at configurable rates for end-to-end testing
-- **Temporal feature engineering** — rolling 1/5/60-min windows, transaction velocity signals, merchant and country encoding
-- **Dual-model architecture** — Isolation Forest (unsupervised baseline) + class-weighted LightGBM (supervised)
-- **Imbalance experiments** — SMOTE vs cost-sensitive learning with precision-recall tradeoff analysis and business cost modeling
-- **Real-time `/score` API** — returns `{score, flag, reason, top_features}` per transaction
-- **Alert throttling** — escalation logic for 3+ flags on same account within a 60-second window
-- **Streamlit monitoring dashboard** — live transaction feed, alert-rate metrics, analyst annotation interface for labeling false positives to feed future retraining
+- Streaming simulator emitting live transaction JSON at configurable rates
+- Rolling 1/5/60-minute windows, velocity signals, merchant and country encoding
+- Isolation Forest baseline + class-weighted LightGBM
+- SMOTE vs cost-sensitive learning, with business cost modeling
+- `/score` API returning score, flag, reason and top features
+- Escalation for 3+ flags on one account within 60 seconds
+- Streamlit dashboard with live feed, alert rates and analyst labeling for retraining
 
 `LightGBM` `Scikit-learn` `SHAP` `FastAPI` `Streamlit` `Docker`
+</details>
 
----
+<details>
+<summary><b>📰 News Recommendation Engine (Medium · Days 12–16)</b></summary>
 
-#### 📰 MEDIUM — News Recommendation Engine
-*Days 12–16 · Vector Search · Caching · Retraining*
+- SentenceTransformers embeddings + FAISS ANN index for sub-millisecond retrieval
+- Recency weighting and diversity-aware re-ranking
+- Offline Precision@k evaluation and relevance inspection notebook
+- Automated incremental re-indexing, LRU query cache, top-query and RPM logs
+- `/recommend` and `/item/{id}` endpoints with a Streamlit search UI
 
-Semantic content recommender with production-grade engineering:
+`SentenceTransformers` `FAISS` `FastAPI` `Streamlit`
+</details>
 
-- SentenceTransformers document embeddings + FAISS ANN index for sub-millisecond retrieval at scale
-- **Recency weighting** + diversity-aware re-ranking for freshness vs relevance balance
-- **Offline evaluation** — Precision@k on held-out queries; qualitative relevance inspection notebook
-- **Automated retraining script** — incrementally re-indexes FAISS after ingesting new articles
-- **LRU query caching** for high-frequency lookups; request monitoring logs track top queries and RPM
-- FastAPI endpoints `/recommend?query=...` and `/item/{id}`; Streamlit search UI with ranked result cards
+<details>
+<summary><b>📉 Customer Churn Prediction (Medium · Days 9–11)</b></summary>
 
-`SentenceTransformers` `FAISS` `FastAPI` `Streamlit` `LRU Cache`
-
----
-
-#### 📉 MEDIUM — Customer Churn Prediction Pipeline
-*Days 9–11 · Tabular ML · Explainability · Deployment*
-
-Full-cycle production ML pipeline for business decision support:
-
-- **Deep EDA** on Telco dataset — target distribution, feature correlation heatmaps, missing value strategies
-- **ColumnTransformer** preprocessing with target encoding, tenure bucketing, and interaction feature engineering
-- **Model comparison** — RandomForest vs LightGBM vs XGBoost with stratified K-Fold CV; ROC AUC and Precision-Recall curve analysis
-- **SHAP explainability** — per-prediction waterfall plots + global feature importance; cost-sensitive threshold calibration (business-defined false positive/negative costs)
-- **FastAPI `/predict`** — `{churn_probability, top_features}`; joblib pipeline serialization; JSON line logging (timestamp + feature hash + score)
-- Dockerized; Streamlit front-end with visual risk gauge calling the predict API
+- Deep EDA on the Telco dataset
+- ColumnTransformer with target encoding, tenure bucketing and interaction features
+- RandomForest vs LightGBM vs XGBoost with stratified K-Fold, ROC AUC and PR curves
+- SHAP waterfall and global importance, cost-sensitive threshold calibration
+- `/predict` API, joblib serialization, JSON line logging
+- Dockerized, with a Streamlit risk gauge
 
 `LightGBM` `XGBoost` `SHAP` `FastAPI` `Streamlit` `Docker` `joblib`
+</details>
 
----
+<details>
+<summary><b>🎭 Real-Time Face Mask Detector (Mini · Days 6–8)</b></summary>
 
-#### 🎭 MINI — Real-Time Face Mask Detector
-*Days 6–8 · Transfer Learning · ONNX · OpenCV*
+- Fine-tuned MobileNetV2 / ResNet18 with albumentations and TensorBoard tracking
+- ONNX / TorchScript conversion with verified inference parity
+- Live webcam detection with bounding boxes, local and Streamlit demos
 
-Low-latency CNN inference system:
+`PyTorch` `OpenCV` `ONNX` `TorchScript` `Streamlit`
+</details>
 
-- **MobileNetV2 / ResNet18** fine-tuned with albumentations augmentations; TensorBoard training logs tracked
-- Converted to **ONNX / TorchScript** for optimized runtime with verified inference parity
-- Real-time webcam feed detection via OpenCV with bounding box overlay; local + Streamlit demo modes
+<details>
+<summary><b>📄 Resume Screening & Role Classification (Mini · Days 1–5)</b></summary>
 
-`PyTorch` `OpenCV` `ONNX` `TorchScript` `albumentations` `Streamlit`
+- pdfplumber extraction and PII-aware cleaning
+- Baseline: TF-IDF → Logistic Regression / SVM with K-Fold and confusion matrix
+- Upgrade: SentenceTransformers → LightGBM, with documented F1 improvement
+- Streamlit UI showing predicted role, extracted fields and top keywords
+- FastAPI wrapper with Pydantic validation, Dockerfile and parser tests
 
----
+`spaCy` `NLTK` `SentenceTransformers` `LightGBM` `FastAPI` `Docker`
+</details>
 
-#### 📄 MINI — Resume Screening & Role Classification
-*Days 1–5 · NLP · Embeddings · Streamlit*
+### 🔬 More Project Details
 
-Two-stage NLP classification pipeline:
+<details>
+<summary><b>🧑‍⚕️ Skin Disease Detection</b></summary>
 
-- PDF text extraction (pdfplumber) + PII-aware cleaning (email/phone regex removal, lowercasing)
-- **Stage 1 — Baseline:** TF-IDF → Logistic Regression / SVM with K-Fold cross-validation and confusion matrix analysis
-- **Stage 2 — Upgrade:** SentenceTransformers embeddings → LightGBM classifier; measurable F1 improvement documented
-- Streamlit UI: upload PDF → predicted job role + extracted fields (skills, experience, education) + top discriminating keywords
-- FastAPI wrapper with Pydantic input validation; Dockerfile; `tests/test_parser.py`
+- ResNet152 transfer learning with class-weighted loss for imbalanced data
+- Tkinter GUI with Training (live plots), Prediction and Evaluation tabs
+- CUDA acceleration, with model artifacts and training logs
+</details>
 
-`spaCy` `NLTK` `SentenceTransformers` `LightGBM` `Streamlit` `FastAPI` `Docker`
+<details>
+<summary><b>🩺 Breast Cancer Detection</b></summary>
 
----
+- Ensemble fusing mammograms, FNAC cytology and clinical features
+- Automated BIRADS rating with precision-recall threshold optimization
+- Reduced diagnostic turnaround time by **40%**
+</details>
 
-### 🧑‍⚕️ [Skin Disease Detection System](https://github.com/Rushikesh-hub/Skin_Disease_Analysis)
-*Deep Learning · ResNet152 · Medical CV · Tkinter GUI*
+<details>
+<summary><b>💬 WhatsApp Chat Analyzer</b></summary>
 
-- **ResNet152** transfer learning classifier for 10+ dermatological conditions with class-weighted loss for imbalanced medical data
-- **Tkinter GUI** with dedicated tabs: Training (live loss/accuracy plots), Prediction (upload image → diagnosis), Evaluation (confusion matrix)
-- CUDA GPU acceleration for training; model artifacts and training logs included
-
-`ResNet152` `PyTorch` `OpenCV` `Tkinter` `CUDA`
-
----
-
-### 🩺 [Breast Cancer Detection System](https://github.com/Rushikesh-hub/Breast_Cancer_Detection_System)
-*Industry Collaboration — Bosch Global Software Technologies*
-
-- Ensemble ML pipeline fusing **mammographic images + FNAC cytology data + clinical features**
-- Automated **BIRADS rating** classification with precision-recall threshold optimization for clinical safety
-- Reduced diagnostic turnaround time by **40%** using medical computer vision techniques
-
-`Ensemble Learning` `OpenCV` `Scikit-learn` `Medical CV`
-
----
-
-### 💬 [WhatsApp Chat Analyzer](https://github.com/Rushikesh-hub/Whatsapp_Chat_Analyzer)
-*NLP · Sentiment Analysis · Data Visualization · Streamlit*
-
-- Sentiment analysis and behavioral trend extraction from raw WhatsApp export files
-- Interactive dashboards: activity heatmaps, emoji frequency analysis, word clouds, response-time patterns
-- Predictive models for messaging preference and communication pattern analysis
-
-`spaCy` `NLTK` `Matplotlib` `Plotly` `Streamlit`
+- Sentiment analysis and behavioral trends from raw exports
+- Activity heatmaps, emoji frequency, word clouds and response-time patterns
+- Predictive models for messaging preferences and communication patterns
+</details>
 
 ---
 
 ## 📅 Learning Roadmaps
 
 <details>
-<summary><b>🗓️ 30-Day AI Engineering Sprint — Classical ML → Production Systems</b></summary>
+<summary><b>🗓️ 30-Day AI Engineering Sprint: Classical ML → Production</b></summary>
 
-**Full coverage:** Python tooling · Git · Statistics & linear algebra intuition · ML fundamentals · Deep learning (CNNs + NLP) · Embeddings & retrieval · Feature engineering · SHAP explainability · FastAPI · Streamlit · Docker · CI/CD · SQL/ETL · Monitoring · MLOps system design
+**Coverage:** Python, Git, statistics, linear algebra, ML, deep learning, embeddings, feature engineering, SHAP, FastAPI, Streamlit, Docker, CI/CD, SQL/ETL, monitoring, MLOps system design
 
-**6 Projects across 30 structured days:**
-
-| Days | Project | Core Skills Learned |
+| Days | Project | Core Skills |
 |---|---|---|
-| 1–5 | Resume Screening (Mini) | TF-IDF, sentence embeddings, Streamlit, FastAPI, Docker |
-| 6–8 | Face Mask Detector (Mini) | CNN transfer learning, albumentations, ONNX, webcam inference |
-| 9–11 | Customer Churn (Medium) | Tabular ML, feature engineering, SHAP, FastAPI deployment |
-| 12–16 | News Recommender (Medium) | FAISS, vector search, caching, offline evaluation, index retraining |
-| 17–21 | Fraud Detection (Medium) | Streaming, anomaly detection, alert throttling, monitoring dashboards |
-| 22–30 | AI Hiring SaaS (Major) | Auth, RAG, job matching, bulk tasks, Docker, CI/CD, load testing, release |
+| 1–5 | Resume Screening | TF-IDF, embeddings, Streamlit, FastAPI, Docker |
+| 6–8 | Face Mask Detector | Transfer learning, albumentations, ONNX, webcam inference |
+| 9–11 | Customer Churn | Tabular ML, SHAP, API deployment |
+| 12–16 | News Recommender | FAISS, caching, offline evaluation, re-indexing |
+| 17–21 | Fraud Detection | Streaming, anomaly detection, alerting, dashboards |
+| 22–30 | AI Hiring SaaS | Auth, RAG, ORM migrations, CI/CD, load testing, release tagging |
 
-**Daily skill map:**
-- Days 1–3 → Python, Git, NLP fundamentals, TF-IDF pipelines, EDA
-- Days 4–8 → Sentence embeddings, CNN transfer learning, ONNX model optimization
-- Days 9–11 → Tabular ML, feature engineering, SHAP explainability, FastAPI production
-- Days 12–16 → Vector databases, FAISS indexing, recommendation systems, monitoring
-- Days 17–21 → Anomaly detection, streaming simulation, alert logic, operational dashboards
-- Days 22–30 → SaaS architecture, JWT auth, DB design + ORM migrations, RAG, job matching, Docker Compose, GitHub Actions CI, load testing, release tagging
-
-→ **Repo:** [AI-ENGINEER-Projects](https://github.com/Rushikesh-hub/AI-ENGINEER-Projects)
+→ [View repo](https://github.com/Rushikesh-hub/AI-ENGINEER-Projects)
 </details>
 
 <details>
-<summary><b>🗓️ 30-Day GenAI, Agentic AI & Advanced AI Engineering Roadmap</b></summary>
+<summary><b>🗓️ 30-Day GenAI & Agentic AI Roadmap</b></summary>
 
-**Full coverage:** LLM APIs · Prompt engineering · RAG architectures · Agentic frameworks (LangChain/AutoGPT) · Tool connectors · Planning-execution loops · Long-term vector memory · Multimodal generation (HuggingFace Diffusers) · MLflow/W&B experiment tracking · ONNX quantization · Multi-agent orchestration · Observability · CI/CD for AI · Canary deployments · Security (prompt injection, PII masking) · Cost benchmarking
+**Coverage:** LLM APIs, prompt engineering, RAG, LangChain / AutoGPT, tool connectors, planning loops, vector memory, multimodal generation, MLflow / W&B, ONNX quantization, multi-agent orchestration, observability, AI CI/CD, canary releases, prompt injection defense, PII masking, cost benchmarking
 
-**7 Industry-Level Projects:**
-
-| # | Project | What It Demonstrates |
+| # | Project | Demonstrates |
 |---|---|---|
-| 1 | **Enterprise RAG Knowledge Assistant** | Production RAG with faithfulness eval, hallucination testing, Docker deployment |
-| 2 | **Agentic Sales Automation Agent** | Tool connectors (search, CRM mock, email), ReAct loop, long-term memory |
-| 3 | **Autonomous Customer Support Orchestrator** | Human-in-the-loop AI, guardrails, rate limiting, safety checks |
-| 4 | **Multimodal Marketing Content Studio** | Text + image generation pipeline (HuggingFace Diffusers CLI) |
-| 5 | **CI/CD Code Review AI Agent** | GitHub Actions-integrated automated PR review and annotation agent |
-| 6 | **Real-Time Embedding Recommendation Engine** | Dense retrieval, ONNX quantization, monitoring dashboard, drift detection |
-| 7 | **Multi-Agent Orchestration Platform** | Agent coordination framework, latency tracking, canary deployments |
+| 1 | Enterprise RAG Knowledge Assistant | Faithfulness and hallucination testing, Docker |
+| 2 | Agentic Sales Automation Agent | Search, CRM mock and email tools, ReAct, long-term memory |
+| 3 | Customer Support Orchestrator | Human-in-the-loop, guardrails, rate limiting |
+| 4 | Multimodal Marketing Studio | Text + image generation with Diffusers CLI |
+| 5 | CI/CD Code Review Agent | Automated PR review via GitHub Actions |
+| 6 | Embedding Recommendation Engine | Dense retrieval, ONNX quantization, drift detection |
+| 7 | Multi-Agent Orchestration Platform | Coordination, latency tracking, canary deployments |
 
-**Weekly progression:**
-- **Week 1 (Days 1–7):** LLM API integration · Prompt engineering · Vector DBs (FAISS/Pinecone) · RAG pipeline · Retrieval accuracy & hallucination testing · Dockerized deployment
-- **Week 2 (Days 8–14):** Agent frameworks (LangChain) · Tool connector design · Plan-execute loops · Long-term memory via vector DB · Guardrails & rate limiting · Safety checks → deployed agent API + architecture case study
-- **Week 3 (Days 15–21):** Text-to-image generation pipeline · Marketing automation CLI · MLflow/W&B tracking · CI Code Review Agent (GitHub Actions) · Embedding recommender system · ONNX model quantization · Monitoring dashboard with drift alerts
-- **Week 4 (Days 22–30):** Multi-agent orchestration · Observability & latency tracking · Canary deployment strategy · Prompt injection defense & PII masking · Performance optimization & cost benchmarking · Portfolio polish · Mock interviews · Resume and demo finalization
+**Weekly progression**
+- **Week 1:** LLM APIs, prompting, vector DBs, RAG, hallucination testing, Docker
+- **Week 2:** Agents, tool connectors, plan-execute loops, memory, guardrails, deployed agent API and case study
+- **Week 3:** Image generation, marketing CLI, experiment tracking, review agent, recommender, quantization, drift alerts
+- **Week 4:** Multi-agent orchestration, observability, canary strategy, security, cost tuning, portfolio, mock interviews, resume and demos
 
-→ **Repos:** [GenAI\_AgenticAI\_Projects](https://github.com/Rushikesh-hub/GenAI_AgenticAI_Projects) · [Genai-Agentic-Engineering](https://github.com/Rushikesh-hub/Genai-Agentic-Engineering)
+→ [GenAI_AgenticAI_Projects](https://github.com/Rushikesh-hub/GenAI_AgenticAI_Projects) · [Genai-Agentic-Engineering](https://github.com/Rushikesh-hub/Genai-Agentic-Engineering)
 </details>
-
----
-
-## 🏢 Professional Experience
-
-**Intern — Centre for Development of Advanced Computing (CDAC), Bangalore**
-*(Mar 2025 – Present)*
-
-- Architected an **IoT Device Management System** using FastAPI, React.js, PostgreSQL, and Docker
-- Served as **Lab Incharge**, managing technical operations and support for 75+ students
 
 ---
 
 ## 🎓 Education
 
-- **B.Tech, Computer Science & Engineering** — IIIT Raichur *(2021–2025)*
-- **12th, Science** — Bright Future Jr College, Maharashtra *(2020–2021)*
-- **10th** — Godavari Public School, Sambhajinagar, Maharashtra *(2018–2019)*
+| Qualification | Institution | Year |
+|---|---|---|
+| B.Tech, Computer Science & Engineering | IIIT Raichur | 2021–2025 |
+| 12th, Science | Bright Future Jr College, Maharashtra | 2020–2021 |
+| 10th | Godavari Public School, Sambhajinagar | 2018–2019 |
+
+## 🏆 Certifications & Leadership
+
+- 🏅 **AI Project Collaboration Certificate**, Bosch Global Software Technologies (2025)
+- 📊 **Technology Consulting Job Simulation**, Deloitte via Forage (2025)
+- 📈 **Data Analytics Job Simulation**, Deloitte via Forage (2025)
+- 🎓 **Teaching Assistant**, Hardware Description Language, IIIT Raichur
+- 🎥 **Video Team Leader**, PR Council, IIIT Raichur (2021–2024): directed 20+ digital campaigns, led cross-functional production under tight deadlines and grew digital reach and engagement by **200%**
 
 ---
 
-## 🏆 Certifications & Achievements
+## 🌱 Currently Exploring
 
-- 🏅 **AI Project Collaboration Certificate** — Bosch Global Software Technologies *(2025)*
-- 📊 **Technology Consulting Job Simulation** — Deloitte via Forage *(2025)*
-- 📈 **Data Analytics Job Simulation** — Deloitte via Forage *(2025)*
-- 🎓 **Teaching Assistant** — Hardware Description Language (HDL), IIIT Raichur
-
----
-
-## 🎥 Leadership
-
-**Video Team Leader — PR Council, IIIT Raichur** *(2021–2024)*
-- Directed **20+ institutional digital campaigns** end-to-end across ideation, production, and publishing
-- Led cross-functional video production workflows under tight event deadlines
-- Grew institutional digital reach and engagement by **200%**
-
----
-
-## 🌱 Currently Building & Exploring
-
-- **Agentic AI** — multi-agent orchestration, ReAct / Plan-and-Execute patterns, tool-augmented LLMs, agent evaluation frameworks
-- **LLM Evaluation** — RAG faithfulness metrics, context precision, hallucination benchmarking at scale
-- **Cloud Deployment** — AWS/GCP, Kubernetes orchestration, scalable vector database management
-- **AI in Healthcare** — scalable medical imaging pipelines and diagnostic AI for clinical settings
-- **MLOps at Scale** — drift monitoring, canary deployments, model registry, cost optimization
+| 🤝 Agentic AI | 🧪 LLM Evaluation | ☁️ Cloud | 🏥 Healthcare AI | 📈 MLOps |
+|---|---|---|---|---|
+| Multi-agent, ReAct, Plan-and-Execute, agent evaluation | RAG faithfulness, context precision, hallucination benchmarks | AWS / GCP, Kubernetes, scalable vector DBs | Medical imaging pipelines, clinical diagnostic AI | Drift monitoring, canary releases, model registry, cost |
 
 ---
 
 ## 📊 GitHub Stats
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Rushikesh-hub&show_icons=true&theme=tokyonight&hide_border=true" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Rushikesh-hub&layout=compact&theme=tokyonight&hide_border=true" height="165" />
-</p>
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Rushikesh-hub&theme=tokyonight&hide_border=true" height="165" />
-</p>
+<div align="center">
 
----
+<img src="https://github-readme-stats.vercel.app/api?username=Rushikesh-hub&show_icons=true&theme=tokyonight&hide_border=true" height="165" alt="GitHub stats" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Rushikesh-hub&layout=compact&theme=tokyonight&hide_border=true" height="165" alt="Top languages" />
+<br/>
+<img src="https://streak-stats.demolab.com/?user=Rushikesh-hub&theme=tokyonight&hide_border=true" height="165" alt="GitHub streak" />
 
-<p align="center">
-  ⭐ <em>Thanks for visiting! Every pinned repo below is a real, deployable AI system — built production-first, not notebook-first.</em>
-</p>
+<br/><br/>
 
+⭐ <em>Thanks for visiting! Built production-first, not notebook-first.</em>
 
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=120&section=footer" width="100%" alt="" />
+
+</div>
