@@ -42,7 +42,7 @@ flowchart LR
 <!-- Add 2–3 bullets about your Project Associate work here -->
 
 ### 🔹 Intern · C-DAC, Bangalore
-`Mar 2025 – Nov 2026`
+`Mar 2025 – Nov 2025`
 - Architected an **IoT Device Management System** using FastAPI, React.js, PostgreSQL and Docker
 - Served as **Lab Incharge**, managing technical operations and support for 75+ students
 
